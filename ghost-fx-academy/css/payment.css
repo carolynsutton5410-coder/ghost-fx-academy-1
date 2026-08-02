@@ -1,0 +1,139 @@
+/* ===========================
+   PAYMENT PAGE
+=========================== */
+
+.payment-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url("../assets/images/payment-bg.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    padding:120px 20px 60px;
+}
+
+.payment-card{
+
+    width:100%;
+    max-width:650px;
+
+    background:rgba(0,0,0,.65);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,215,0,.25);
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:0 0 45px rgba(255,215,0,.15);
+
+}
+
+.payment-card h1{
+
+    font-size:46px;
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+.payment-card h2{
+
+    color:#FFD700;
+
+    font-size:70px;
+
+    margin:25px 0;
+
+}
+
+.payment-card ul{
+
+    list-style:none;
+
+    margin:30px 0;
+
+}
+
+.payment-card li{
+
+    color:white;
+
+    margin:14px 0;
+
+    font-size:22px;
+
+}
+
+.payment-card input{
+
+    width:100%;
+
+    padding:18px;
+
+    margin:12px 0;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+}
+
+#payBtn{
+
+    width:100%;
+
+    padding:20px;
+
+    margin-top:25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#FFD700;
+
+    color:black;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#payBtn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 0 35px gold;
+
+}
+
+.secure{
+
+    margin-top:20px;
+
+    color:#ddd;
+
+    font-size:15px;
+
+}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Login | Ghost FX Academy</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!--==========================
+NAVBAR
+===========================-->
+
+<header class="navbar">
+
+<div class="container nav-container">
+
+<a href="index.html">
+
+<img src="images/logo.png" class="logo" alt="Ghost FX Logo">
+
+</a>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="index.html#about">About</a></li>
+
+<li><a href="index.html#pricing">Pricing</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<!--==========================
+LOGIN SECTION
+===========================-->
+
+<section class="login-page">
+
+<div class="login-overlay"></div>
+
+<div class="container login-container">
+
+<div class="login-left">
+
+<h1>👻 Ghost FX Academy</h1>
+
+<h2>Welcome Back Trader</h2>
+
+<p>
+
+Login to continue your trading journey, complete your lessons, monitor your progress, and become a consistently profitable trader.
+
+</p>
+
+<ul class="login-features">
+
+<li>✔ Access Premium Lessons</li>
+
+<li>✔ Track Your Progress</li>
+
+<li>✔ Download Course Materials</li>
+
+<li>✔ View Your Certificate</li>
+
+</ul>
+
+</div>
+
+<div class="login-right">
+
+<form id="loginForm" class="login-card">
+
+<h2>Student Login</h2>
+
+<div class="form-group">
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="email"
+placeholder="Enter your email"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Password</label>
+
+<input
+type="password"
+id="password"
+placeholder="Enter your password"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+<input type="checkbox" id="showPassword">
+
+Show Password
+
+</label>
+
+</div>
+
+<p id="message"></p>
+
+<button
+id="loginButton"
+type="submit"
+class="btn btn-primary">
+
+Login
+
+</button>
+
+<div class="register-link">
+
+<p>
+
+Don't have an account?
+
+<a href="register.html">
+
+Register Here
+
+</a>
+
+</p>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+FOOTER
+===========================-->
+
+<footer class="footer">
+
+<div class="container footer-grid">
+
+<div>
+
+<img src="images/logo.png" class="footer-logo" alt="Ghost FX Logo">
+
+<p>
+
+Ghost FX Academy is committed to raising disciplined Forex and Gold traders using institutional Smart Money Concepts.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="register.html">Register</a></li>
+
+<li><a href="payment.html">Payment</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>📞 07015860911</p>
+
+<p>📧 support@ghostfxacademy.com</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Ghost FX Academy. All Rights Reserved.
+
+</div>
+
+</footer>
+
+<script src="js/login.js"></script>
+
+<script>
+
+const showPassword = document.getElementById("showPassword");
+
+const password = document.getElementById("password");
+
+showPassword.addEventListener("change",function(){
+
+password.type = this.checked ? "text" : "password";
+
+});
+
+</script>
+
+</body>
+
+</html>

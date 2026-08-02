@@ -1,0 +1,296 @@
+/* ======================================================
+   GHOST FX ACADEMY
+   REGISTER PAGE
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#050505;
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+/* ======================================================
+   MAIN CONTAINER
+====================================================== */
+
+.register-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    min-height:100vh;
+
+}
+
+/* ======================================================
+   LEFT PANEL
+====================================================== */
+
+.register-left{
+
+    background:linear-gradient(135deg,#000,#111);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    padding:70px;
+
+}
+
+.register-left h1{
+
+    color:gold;
+
+    font-size:46px;
+
+    margin-bottom:25px;
+
+}
+
+.register-left h2{
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+.register-left p{
+
+    color:#d1d5db;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+}
+
+/* ======================================================
+   RIGHT PANEL
+====================================================== */
+
+.register-right{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+
+}
+
+form{
+
+    width:100%;
+
+    max-width:500px;
+
+    background:#111827;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    box-shadow:0 0 35px rgba(255,215,0,.15);
+
+}
+
+form h2{
+
+    text-align:center;
+
+    color:gold;
+
+    margin-bottom:30px;
+
+}
+
+/* ======================================================
+   FORM
+====================================================== */
+
+.form-group{
+
+    margin-bottom:20px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.form-group input,
+.form-group select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    outline:none;
+
+    background:white;
+
+    color:#111827;
+
+}
+
+.form-group input:focus,
+.form-group select:focus{
+
+    border:2px solid gold;
+
+}
+
+/* ======================================================
+   BUTTON
+====================================================== */
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    background:gold;
+
+    color:black;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#ffd700;
+
+    transform:translateY(-2px);
+
+}
+
+/* ======================================================
+   MESSAGE BOX
+====================================================== */
+
+#message{
+
+    min-height:24px;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}
+
+.success{
+
+    color:#22c55e;
+
+}
+
+.error{
+
+    color:#ef4444;
+
+}
+
+/* ======================================================
+   LOGIN LINK
+====================================================== */
+
+.login-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+.login-link a{
+
+    color:gold;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ======================================================
+   MOBILE
+====================================================== */
+
+@media(max-width:900px){
+
+    .register-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .register-left{
+
+        display:none;
+
+    }
+
+    .register-right{
+
+        padding:25px;
+
+    }
+
+    form{
+
+        padding:30px;
+
+    }
+
+}

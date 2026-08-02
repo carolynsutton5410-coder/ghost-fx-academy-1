@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Ghost FX Academy | Student Portal</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="css/student.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+SIDEBAR
+=========================== -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+👻 Ghost FX Academy
+
+</div>
+
+<ul>
+
+<li>
+
+<a href="#">
+
+🏠 Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="lesson1.html">
+
+📚 Lessons
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+📈 Progress
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+🏆 Certificate
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+📥 Downloads
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+📢 Announcements
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#"
+onclick="logout()">
+
+🚪 Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- ===========================
+MAIN
+=========================== -->
+
+<main class="main">
+
+<header>
+
+<div>
+
+<h1>
+
+Welcome,
+
+<span id="welcomeStudent">
+
+Loading...
+
+</span>
+
+</h1>
+
+<p>
+
+Have a profitable trading day.
+
+</p>
+
+</div>
+
+</header>
+
+<!-- ===========================
+PROFILE
+=========================== -->
+
+<section class="profile-card">
+
+<h2>
+
+Student Information
+
+</h2>
+
+<div class="profile-grid">
+
+<div>
+
+<strong>Name</strong>
+
+<p id="studentName">
+
+Loading...
+
+</p>
+
+</div>
+
+<div>
+
+<strong>Student ID</strong>
+
+<p id="studentID">
+
+Loading...
+
+</p>
+
+</div>
+
+<div>
+
+<strong>Email</strong>
+
+<p id="studentEmail">
+
+Loading...
+
+</p>
+
+</div>
+
+<div>
+
+<strong>Phone</strong>
+
+<p id="studentPhone">
+
+Loading...
+
+</p>
+
+</div>
+
+<div>
+
+<strong>Course</strong>
+
+<p id="studentCourse">
+
+Loading...
+
+</p>
+
+</div>
+
+<div>
+
+<strong>Status</strong>
+
+<p id="studentStatus">
+
+Loading...
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+PROGRESS
+=========================== -->
+
+<section class="progress-card">
+
+<h2>
+
+Course Progress
+
+</h2>
+
+<div class="progress">
+
+<div
+id="progressBar">
+
+0%
+
+</div>
+
+</div>
+
+<p
+id="progressText">
+
+0%
+
+</p>
+
+</section>
+
+<!-- ===========================
+QUOTE
+=========================== -->
+
+<section class="quote">
+
+<h2>
+
+Today's Trading Wisdom
+
+</h2>
+
+<p id="dailyQuote">
+
+Loading...
+
+</p>
+
+</section>
+
+<!-- ===========================
+MODULES
+=========================== -->
+
+<section class="modules">
+
+<h2>
+
+Course Modules
+
+</h2>
+
+<div class="module-grid">
+
+<div
+class="module-card"
+id="module1">
+
+<h3>
+
+Module 1
+
+</h3>
+
+<p>
+
+Introduction
+
+</p>
+
+<a
+href="lesson1.html">
+
+<button>
+
+Start Lesson
+
+</button>
+
+</a>
+
+</div>
+
+<div
+class="module-card locked"
+id="module2">
+
+<h3>
+
+Module 2
+
+</h3>
+
+<p>
+
+Market Structure
+
+</p>
+
+<button disabled>
+
+Locked
+
+</button>
+
+</div>
+
+<div
+class="module-card locked"
+id="module3">
+
+<h3>
+
+Module 3
+
+</h3>
+
+<p>
+
+Liquidity
+
+</p>
+
+<button disabled>
+
+Locked
+
+</button>
+
+</div>
+
+<div
+class="module-card locked"
+id="module4">
+
+<h3>
+
+Module 4
+
+</h3>
+
+<p>
+
+Entries
+
+</p>
+
+<button disabled>
+
+Locked
+
+</button>
+
+</div>
+
+<div
+class="module-card locked"
+id="module5">
+
+<h3>
+
+Module 5
+
+</h3>
+
+<p>
+
+Risk Management
+
+</p>
+
+<button disabled>
+
+Locked
+
+</button>
+
+</div>
+
+<div
+class="module-card locked"
+id="module6">
+
+<h3>
+
+Module 6
+
+</h3>
+
+<p>
+
+Trading Psychology
+
+</p>
+
+<button disabled>
+
+Locked
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="js/student.js"></script>
+
+<footer class="footer">
+
+    <div class="footer-logo">
+
+        <img src="assets/images/logo.png">
+
+    </div>
+
+    <p>
+
+        Ghost FX Academy © 2026
+
+    </p>
+
+    <p>
+
+        Professional Forex & Gold Trading Mentorship
+
+    </p>
+
+    <p>
+
+        Support: 07015860911
+
+    </p>
+
+</footer>
+
+<script src="js/header.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ======================================================
+     PAGE INFORMATION
+======================================================= -->
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ghost FX Academy | Admin Dashboard</title>
+
+<!-- ======================================================
+     ADMIN STYLESHEET
+======================================================= -->
+
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+<!-- ======================================================
+     SIDEBAR
+======================================================= -->
+
+<aside class="sidebar">
+
+<h2>👻 Ghost FX</h2>
+
+<ul>
+
+<li><a href="#">📊 Dashboard</a></li>
+
+<li><a href="#">👨 Students</a></li>
+
+<li><a href="#">📚 Lessons</a></li>
+
+<li><a href="#">🏆 Certificates</a></li>
+
+<li><a href="#">📈 Statistics</a></li>
+
+<li><a href="#">⚙ Settings</a></li>
+
+<li><a href="#">🚪 Logout</a></li>
+
+</ul>
+
+</aside>
+
+<!-- ======================================================
+     DASHBOARD CARDS
+======================================================= -->
+
+<section class="dashboard-grid">
+
+<div class="card">
+
+<h3>Total Students</h3>
+
+<h2 id="studentCount">0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Lessons</h3>
+
+<h2>6</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Certificates Issued</h3>
+
+<h2>0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Revenue</h3>
+
+<h2>$0</h2>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+     STUDENT MANAGEMENT
+======================================================= -->
+
+<section class="students-section">
+
+<h2>👨 Student Management</h2>
+
+<!-- ======================================================
+     ADD STUDENT FORM
+======================================================= -->
+
+<div class="student-form">
+
+<input
+type="text"
+id="studentName"
+placeholder="Student Name">
+
+<input
+type="email"
+id="studentEmail"
+placeholder="Student Email">
+
+<button onclick="addStudent()">
+
+➕ Add Student
+
+</button>
+
+</div>
+
+<!-- ======================================================
+     STUDENT TABLE
+======================================================= -->
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+<tr>
+
+<td colspan="4">
+
+No students registered.
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+<!-- ======================================================
+     ADMIN JAVASCRIPT
+======================================================= -->
+
+<script src="js/admin.js"></script>
+
+<footer class="footer">
+
+    <div class="footer-logo">
+
+        <img src="assets/images/logo.png">
+
+    </div>
+
+    <p>
+
+        Ghost FX Academy © 2026
+
+    </p>
+
+    <p>
+
+        Professional Forex & Gold Trading Mentorship
+
+    </p>
+
+    <p>
+
+        Support: 07015860911
+
+    </p>
+
+</footer>
+</body>
+
+</html>

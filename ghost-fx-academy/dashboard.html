@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard | Ghost FX Academy</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<script>
+
+if(localStorage.getItem("loggedIn")!=="true"){
+
+window.location.href="login.html";
+
+}
+
+</script>
+<body>
+
+<!--==========================
+NAVBAR
+===========================-->
+
+<header class="navbar">
+
+<div class="container nav-container">
+
+<a href="index.html">
+
+<img src="images/logo.png" class="logo">
+
+</a>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="index.html#about">About</a></li>
+
+<li><a href="index.html#classes">Classes</a></li>
+
+<li><a href="index.html#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<!--==========================
+DASHBOARD
+===========================-->
+
+<section class="dashboard">
+
+<div class="container">
+
+<div class="dashboard-header">
+
+<div>
+
+<h1>
+
+Welcome back,
+
+<span id="studentName"></span>
+
+</h1>
+
+<p>
+
+Ghost FX Trading Academy Student Dashboard
+
+</p>
+
+</div>
+
+<div>
+
+<a href="#" id="logoutBtn" class="btn btn-secondary">
+
+Logout
+
+</a>
+
+</div>
+
+</div>
+
+<div class="dashboard-grid">
+
+<div class="dashboard-card">
+
+<h3>📘 Lesson 1</h3>
+
+<p>Smart Money Concepts Introduction</p>
+
+<a href="lessons/lesson1.html" class="btn btn-primary">
+
+Start Lesson
+
+</a>
+
+</div>
+
+<div class="dashboard-card">
+
+<h3>📊 Course Progress</h3>
+
+<p>1 of 14 Lessons Completed</p>
+
+<div class="progress-bar">
+
+<div class="progress-fill"></div>
+
+</div>
+
+</div>
+
+<div class="dashboard-card locked">
+
+<h3>🔒 Lesson 2</h3>
+
+<p>Available after Lesson 1</p>
+
+</div>
+
+<div class="dashboard-card locked">
+
+<h3>📝 Assignment</h3>
+
+<p>Available after Lesson 1</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<h3>📅 Class Schedule</h3>
+
+<p>24 August – 10 September</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<h3>📞 Support</h3>
+
+<p>07015860911</p>
+
+<a href="https://wa.me/2347015860911" class="btn btn-secondary">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+FOOTER
+===========================-->
+
+<footer class="footer">
+
+<div class="container">
+
+<p>
+
+© 2026 Ghost FX Academy • All Rights Reserved
+
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+document.getElementById("studentName").innerHTML =
+
+localStorage.getItem("studentName") || "Student";
+
+</script>
+
+<script>
+
+document.getElementById("logoutBtn").onclick=function(){
+
+localStorage.removeItem("loggedIn");
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+<script>
+
+document.getElementById("studentName").innerHTML=
+
+localStorage.getItem("studentName");
+
+</script>
+
+</body>
+
+</html>

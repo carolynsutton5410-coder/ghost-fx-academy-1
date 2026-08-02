@@ -1,0 +1,269 @@
+/* ==========================================================
+   GHOST FX ACADEMY
+   FILE: admin.css
+========================================================== */
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Arial,Helvetica,sans-serif;
+
+display:flex;
+
+background:#0f172a;
+
+color:white;
+
+}
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+.sidebar{
+
+width:250px;
+
+height:100vh;
+
+background:#111827;
+
+padding:30px;
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+}
+
+.sidebar h2{
+
+color:#16a34a;
+
+margin-bottom:40px;
+
+}
+
+.sidebar ul{
+
+list-style:none;
+
+}
+
+.sidebar li{
+
+margin:20px 0;
+
+}
+
+.sidebar a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.sidebar a:hover{
+
+color:#16a34a;
+
+}
+
+/* ==========================================================
+   MAIN CONTENT
+========================================================== */
+
+.main-content{
+
+margin-left:250px;
+
+padding:40px;
+
+width:100%;
+
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.page-header{
+
+margin-bottom:40px;
+
+}
+
+.page-header h1{
+
+font-size:36px;
+
+margin-bottom:10px;
+
+}
+
+/* ==========================================================
+   DASHBOARD GRID
+========================================================== */
+
+.dashboard-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+margin-bottom:40px;
+
+}
+
+.card{
+
+background:#1e293b;
+
+padding:25px;
+
+border-radius:12px;
+
+border-left:5px solid #16a34a;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+color:#bbbbbb;
+
+}
+
+.card h2{
+
+font-size:32px;
+
+}
+
+/* ==========================================================
+   TABLE
+========================================================== */
+
+.students-section{
+
+background:#1e293b;
+
+padding:25px;
+
+border-radius:12px;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+th,td{
+
+padding:15px;
+
+text-align:left;
+
+border-bottom:1px solid #334155;
+
+}
+
+th{
+
+color:#16a34a;
+
+}
+/* ==========================================================
+   STUDENT FORM
+========================================================== */
+
+.student-form{
+
+    display:flex;
+
+    gap:15px;
+
+    margin:25px 0;
+
+    flex-wrap:wrap;
+
+}
+
+.student-form input{
+
+    flex:1;
+
+    min-width:220px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#ffffff;
+
+    color:#111827;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+.student-form input:focus{
+
+    border:2px solid #16a34a;
+
+}
+
+.student-form button{
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.student-form button:hover{
+
+    background:#22c55e;
+
+}

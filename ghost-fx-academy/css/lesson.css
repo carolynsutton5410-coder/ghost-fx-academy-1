@@ -1,0 +1,384 @@
+/*======================================================
+GHOST FX ACADEMY
+LESSON PAGE
+======================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#ffffff;
+    line-height:1.7;
+
+    background:
+    linear-gradient(rgba(5,5,5,.90),rgba(5,5,5,.90)),
+    url("../images/payment-bg.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+/*====================================
+NAVBAR
+====================================*/
+
+.navbar{
+    position:sticky;
+    top:0;
+    width:100%;
+    background:rgba(5,5,5,.85);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+    z-index:999;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 20px;
+}
+
+.logo{
+    width:70px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#FFD700;
+}
+
+/*====================================
+LESSON
+====================================*/
+
+.lesson{
+
+    padding:70px 20px;
+
+}
+
+.container{
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+/*====================================
+HEADER
+====================================*/
+
+.lesson-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.lesson-header h1{
+
+    font-size:55px;
+
+    color:#FFD700;
+
+    margin-bottom:15px;
+
+}
+
+.lesson-header p{
+
+    color:#cccccc;
+
+    font-size:20px;
+
+}
+
+/*====================================
+PROGRESS
+====================================*/
+
+.progress-card{
+
+    background:#111;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:35px;
+
+}
+
+.progress-card h3{
+
+    color:#FFD700;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#222;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin:15px 0;
+
+}
+
+.progress-fill{
+
+    width:7%;
+
+    height:100%;
+
+    background:#FFD700;
+
+}
+
+/*====================================
+CARDS
+====================================*/
+
+.lesson-card{
+
+    background:#111827;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    margin-bottom:30px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    transition:.35s;
+
+}
+
+.lesson-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#FFD700;
+
+}
+
+.lesson-card h2{
+
+    color:#FFD700;
+
+    margin-bottom:20px;
+
+}
+
+.lesson-card p{
+
+    color:#dddddd;
+
+    margin-bottom:15px;
+
+}
+
+.lesson-card ul,
+
+.lesson-card ol{
+
+    margin-left:25px;
+
+}
+
+.lesson-card li{
+
+    margin-bottom:12px;
+
+}
+
+/*====================================
+VIDEO
+====================================*/
+
+.video-placeholder{
+
+    width:100%;
+
+    height:450px;
+
+    border-radius:15px;
+
+    border:2px dashed #FFD700;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:#FFD700;
+
+    background:#1b1b1b;
+
+}
+
+/*====================================
+TRADING CHART
+====================================*/
+
+.lesson-chart{
+
+    width:100%;
+
+    border-radius:15px;
+
+    margin:20px 0;
+
+    border:2px solid rgba(255,215,0,.20);
+
+}
+
+/*====================================
+BUTTONS
+====================================*/
+
+.lesson-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn{
+
+    padding:16px 35px;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+
+.btn-primary{
+
+    background:#FFD700;
+
+    color:#000;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 30px rgba(255,215,0,.40);
+
+}
+
+.btn-secondary{
+
+    border:2px solid #FFD700;
+
+    color:#FFD700;
+
+}
+
+.btn-secondary:hover{
+
+    background:#FFD700;
+
+    color:#000;
+
+}
+
+/*====================================
+FOOTER
+====================================*/
+
+.footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    color:#999;
+
+    margin-top:50px;
+
+}
+
+/*====================================
+RESPONSIVE
+====================================*/
+
+@media(max-width:900px){
+
+.lesson-header h1{
+
+font-size:38px;
+
+}
+
+.video-placeholder{
+
+height:240px;
+
+}
+
+.lesson-buttons{
+
+flex-direction:column;
+
+}
+
+.nav-links{
+
+display:none;
+
+}
+
+}
